@@ -1,0 +1,19 @@
+// A second, unrelated program: nothing here mentions Portugal or job adverts.
+// describeDelivery is pure, so a host can call it with no context, key or provider.
+
+type Delivery =
+    | Tracked(Quote)
+    | Unknown
+
+fn describeDelivery(delivery: Delivery) -> Text {
+    match delivery {
+        Tracked(_) => "Tracking reference found"
+        Unknown    => "No tracking reference"
+    }
+}
+
+fn findTracking(message: Text) -> Result<Delivery, ModelError> uses Model {
+    infer Delivery from message {
+        "Does this message contain a parcel tracking reference? Quote the reference exactly for Tracked. Otherwise return Unknown."
+    }
+}

@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "fixtures": [
+    {
+      "fingerprint": "sha256:8af40e70f3af8e204ad42ace530177ab23e9ede458c1dbd6edd4f7abe76a5760",
+      "input": "Remote across the EU.",
+      "response": {
+        "tag": "Allowed",
+        "quote": "Remote across the EU"
+      }
+    },
+    {
+      "fingerprint": "sha256:9cb8598bcb79870454ff400ce17c9e92c1eb63c5d3e24d4af82bb6ca699aa79b",
+      "input": "UK residents only.",
+      "response": {
+        "tag": "Excluded",
+        "quote": "UK residents only"
+      }
+    },
+    {
+      "fingerprint": "sha256:5dd9d1593650dcf787b0195a8c40fbf2585009720c08a0064992612def9bd6ee",
+      "input": "Remote. UK hours.",
+      "response": {
+        "tag": "Unclear",
+        "quote": null
+      }
+    },
+    {
+      "fingerprint": "sha256:724aee9e4fd27e0cbe3b704f6f115352255cfa88817857a27aab7df3908da324",
+      "input": "Our HQ is in London. You may work from anywhere in Portugal.",
+      "response": {
+        "tag": "Allowed",
+        "quote": "You may work from anywhere in Portugal"
+      }
+    },
+    {
+      "fingerprint": "sha256:ae165f115127535a9cfb1ffe59772d665eae9ac7a982696a7ab253f326743319",
+      "input": "We hire remotely in Spain and France only.",
+      "response": {
+        "tag": "Excluded",
+        "quote": "We hire remotely in Spain and France only"
+      }
+    },
+    {
+      "fingerprint": "sha256:44f13b1a9f7b4cb8ca23a4062690884248d6ec86dbb6cb0eff93b5adc9a28b4a",
+      "input": "Our team has colleagues in Spain and France.",
+      "response": {
+        "tag": "Unclear",
+        "quote": null
+      }
+    },
+    {
+      "fingerprint": "sha256:36da5d03e2d517f00d468aa7f1cf8ab3178faafe2c27b284c3ba3ad31040609d",
+      "input": "Hiring anywhere in the EU except Portugal.",
+      "response": {
+        "tag": "Excluded",
+        "quote": "except Portugal"
+      }
+    },
+    {
+      "fingerprint": "sha256:99191d3a8873f2bb79e7f82c18e884bcb52fff98dbf99de5cf4b5799e52def89",
+      "input": "Location policy A: Portugal is eligible. Location policy B: Portugal is ineligible. Both apply to this role.",
+      "response": {
+        "tag": "Unclear",
+        "quote": null
+      }
+    }
+  ]
+}

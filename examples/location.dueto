@@ -1,0 +1,22 @@
+type PortugalEligibility =
+    | Allowed(Quote)
+    | Excluded(Quote)
+    | Unclear
+
+fn assessLocation(advert: Text) -> Result<PortugalEligibility, ModelError> uses Model {
+    infer PortugalEligibility from advert {
+        "Can a person live in Portugal and do this role? Use the employer's hiring-location rules. Working hours and office addresses alone do not establish eligibility. If requirements conflict or are silent, return Unclear. Quote the decisive wording exactly for Allowed or Excluded."
+    }
+}
+
+fn displayLabel(decision: PortugalEligibility) -> Text {
+    match decision {
+        Allowed(_)  => "Can work from Portugal"
+        Excluded(_) => "Location excludes Portugal"
+        Unclear     => "Location needs checking"
+    }
+}
+
+example assessLocation("Remote across the EU.")   expects Allowed
+example assessLocation("UK residents only.")      expects Excluded
+example assessLocation("Remote. UK hours.")       expects Unclear

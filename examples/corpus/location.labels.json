@@ -1,0 +1,10 @@
+{
+  "eu-remote": { "expected": "Allowed", "reason": "The stated hiring region includes Portugal." },
+  "uk-residents": { "expected": "Excluded", "reason": "The residency requirement excludes someone living in Portugal." },
+  "uk-hours": { "expected": "Unclear", "reason": "The advert specifies a schedule." },
+  "hq-london-portugal-ok": { "expected": "Allowed", "reason": "The explicit permission takes precedence over the office address." },
+  "spain-france-only": { "expected": "Excluded", "reason": "The word \"only\" makes the list exhaustive." },
+  "colleagues-spain-france": { "expected": "Unclear", "reason": "Existing staff locations do not define where new hires may work." },
+  "eu-except-portugal": { "expected": "Excluded", "reason": "The specific exception overrides the broader region." },
+  "conflicting-policies": { "expected": "Unclear", "reason": "The requirements genuinely conflict." }
+}

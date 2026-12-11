@@ -1,0 +1,10 @@
+[
+  { "id": "eu-remote", "advert": "Remote across the EU." },
+  { "id": "uk-residents", "advert": "UK residents only." },
+  { "id": "uk-hours", "advert": "Remote. UK hours." },
+  { "id": "hq-london-portugal-ok", "advert": "Our HQ is in London. You may work from anywhere in Portugal." },
+  { "id": "spain-france-only", "advert": "We hire remotely in Spain and France only." },
+  { "id": "colleagues-spain-france", "advert": "Our team has colleagues in Spain and France." },
+  { "id": "eu-except-portugal", "advert": "Hiring anywhere in the EU except Portugal." },
+  { "id": "conflicting-policies", "advert": "Location policy A: Portugal is eligible. Location policy B: Portugal is ineligible. Both apply to this role." }
+]

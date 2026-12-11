@@ -1,0 +1,32 @@
+{
+  "name": "dueto-language",
+  "version": "0.1.0",
+  "description": "Dueto Language v0.1: a small typed language that compiles to JavaScript ES modules for Node.js",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "dueto": "dist/src/cli.js"
+  },
+  "exports": {
+    ".": "./dist/src/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dueto": "node dist/src/cli.js",
+    "test": "npm run --silent build && node --test \"dist/test/**/*.test.js\"",
+    "demo": "node scripts/demo.mjs",
+    "eval:live": "node scripts/eval-live.mjs",
+    "fixtures:rekey": "node scripts/rekey-fixtures.mjs"
+  },
+  "dependencies": {
+    "openai": "^7.72.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.0.2"
+  }
+}
